@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brylle's Color Box</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .container {
+            text-align: center;
+        }
+
+        .color-box {
+            width: 300px;
+            height: 200px;
+            background-color: #a8daf9;
+            border-radius: 25px;
+            margin: 10px auto;
+            box-shadow: 0 0 30px rgba(0, 157, 255, 0.4);
+            transition: background-color 0.4s ease, transform 0.3s ease;
+        }
+
+        .color-box:hover {
+            transform: scale(1.05);
+        }
+
+        .change-btn {
+            margin-top: 20px;
+            background-color: #a8daf9;
+            color: #222;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 119, 204, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .change-btn:hover {
+            background-color: #0077cc;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 119, 204, 0.4);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #0077cc;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: black;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i>Change My Colors!</i> ✮⋆˙</h1>
+        <p>Click the button below to see a pastel magic ₊✩‧₊˚౨ৎ˚₊✩‧₊</p>
+
+        <div class="color-box" id="colorBox"></div>
+
+        <button class="change-btn" onclick="changeColor()">Change Color</button>
+        <br>
+        <a href="index.html" class="back-link">← Back to Portfolio</a>
+    </div>
+
+    <script>
+        function changeColor() {
+            const box = document.getElementById('colorBox');
+            const pastelColors = [
+                '#a8daf9', 
+                '#f9c6c9', 
+                '#f9e2a8', 
+                '#c6f9d8', 
+                '#e0c6f9', 
+                '#f9d3a8'  
+            ];
+            const randomColor = pastelColors[Math.floor(Math.random() * pastelColors.length)];
+            box.style.backgroundColor = randomColor;
+        }
+    </script>
+</body>
+</html>

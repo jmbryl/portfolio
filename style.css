@@ -1,0 +1,507 @@
+body {
+    background: linear-gradient(135deg, #a8daf9, #a8daf9);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.upper {
+    display: flex;                 
+    justify-content: center;       
+    align-items: center;           
+    gap: 80px;                 
+    padding: 10px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-radius: 0 0 20px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.upper a {      
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #0077cc;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.upper a:hover {
+    color: black;
+    transform: scale(1.1);
+}
+
+.upper img {
+    width: 180px;                  
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.upper img:hover {
+    transform: rotate(5deg) scale(1.05);
+}
+
+.image {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.image img {
+    border-radius: 20px;
+    box-shadow: 0 0 50px rgba(0, 157, 255, 0.5);
+}
+
+.name {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #222;
+    line-height: 10px;
+}
+
+.name #subtext {
+    font-size: 24px;
+}
+
+.name p:hover {
+    color: #0077cc;   
+    transition: 0.3s ease;
+}
+
+.button-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    background-color: white;
+    color: #222;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0, 119, 204, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0077cc;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 119, 204, 0.4);
+}
+
+.container {
+    background: white;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.container img {
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    border: 5px solid #0077cc;
+    box-shadow: 0 0 20px rgba(0, 157, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+.container img:hover {
+    transform: scale(1.1);
+}
+
+.container h4 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #0077cc;
+}
+
+.project-card {
+    background: linear-gradient(135deg, #ffffff, #f4faff);
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card h3 {
+    margin-top: 0;
+    color: #ff6f61;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.container ul li a {
+    color: #0077cc;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.container ul li a:hover {
+    color: #ff6f61;
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.contact {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #0077cc;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 15px;
+    border: 2px solid #0077cc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: white;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff6f61;
+    box-shadow: 0 0 8px rgba(0,119,204,0.6);
+}
+.contact-form button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #0077cc, #00aaff);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.contact-form button:hover {
+    background: linear-gradient(90deg, #00aaff, #0077cc);
+    transform: scale(1.05);
+}
+
+/* Login Section */
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #a8daf9, #a8daf9);
+}
+
+.login-box {
+    background: white;
+    padding: 40px 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.login-box h2 {
+    font-size: 28px;
+    color: #0077cc;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form input {
+    padding: 12px 15px;
+    border: 2px solid #0077cc;
+    border-radius: 10px;
+    font-size: 16px;
+    background: #f9f9f9;
+    outline: none;
+    transition: 0.3s;
+}
+
+.login-form input:focus {
+    border-color: #00aaff;
+    box-shadow: 0 0 6px rgba(0,119,204,0.4);
+    background: white;
+}
+
+.login-form button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0077cc, #00aaff);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-form button:hover {
+    background: linear-gradient(90deg, #00aaff, #0077cc);
+    transform: scale(1.05);
+}
+
+.signup-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Registration Section */
+.register {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #a8daf9, #a8daf9);
+}
+
+.register-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    max-width: 900px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Split into 2 sides */
+    gap: 0;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Left side */
+.register-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.register-info h2 {
+    font-size: 32px;
+    color: #0077cc;
+    margin-bottom: 15px;
+    line-height: 0;
+}
+
+.register-info p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Right side - form */
+.register-form {
+    display: flex;
+    flex-direction: column; /* stack inputs vertically */
+    gap: 15px;              /* spacing between inputs */
+    width: 100%;
+}
+
+.register-form input {
+    padding: 14px 16px;
+    border: 2px solid #0077cc;
+    border-radius: 10px;
+    font-size: 16px;
+    background: #f9f9f9;
+    outline: none;
+    transition: 0.3s;
+    width: 100%;            /* full width */
+    box-sizing: border-box;
+}
+
+.register-form button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0077cc, #00aaff);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: 100%;            /* button matches inputs */
+}
+
+.register-form input:focus {
+    border-color: #00aaff;
+    box-shadow: 0 0 6px rgba(0,119,204,0.4);
+    background: white;
+}
+
+/* Confirm Password spans both columns */
+.register-form .full-width {
+    grid-column: span 2;
+}
+
+.register-form button:hover {
+    background: linear-gradient(90deg, #00aaff, #0077cc);
+    transform: scale(1.05);
+}
+
+/* Switch to login link */
+.switch-form {
+    grid-column: span 2;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.switch-form a {
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch-form a:hover {
+    text-decoration: underline;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scoped only to table page */
+body.table-page {
+    background: linear-gradient(135deg, #a8daf9, #d0ecfb);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Table container styled like login/register box */
+.table-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 800px;
+    animation: fadeIn 1s ease-in-out;
+    text-align: center;
+}
+
+.table-container h2 {
+    margin-bottom: 20px;
+    color: #0077cc;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+table thead {
+    background: #0077cc;
+    color: white;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+table tbody tr:hover {
+    background: #e6f4ff;
+}
+
+#back-btn {
+    justify-content: center;
+    display: inline-block;
+    background-color: #a8daf9;
+    color: #222;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0, 119, 204, 0.3);
+    transition: all 0.3s ease;
+    margin-top: 30px;
+}
+
+#back-btn:hover {
+    background-color: #0077cc;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 119, 204, 0.4);
+}
+
